@@ -1,15 +1,8 @@
-# Advanced Financial Matrix v1.0.6 - expansion repair
+# Advanced Financial Matrix 1.0.7 - reconstructed source preview
+This is a NEW source scaffold, not a compiled pbiviz and not a patch of v1.0.6. The earlier ZIP was not available in this environment.
 
-Full source project (not a patch).
+Implemented: independent dimension/custom row types, explicit spacer rows, empty dimension title flattening, parent aggregation, compact expand toggles, scroll container with preserved scroll position, floating insertion editor, and basic formula evaluation.
 
-## Fixed
-- Expand icon uses a native 12px borderless triangle with `aria-expanded` and `aria-label`.
-- Click handler stops propagation so Design mode row selection does not intercept expansion clicks.
-- Expand all / Collapse all buttons operate on the full nested row tree in Design mode.
-- Collapsing affects rendering only, not the already-calculated parent totals.
-- Existing v1.0.5 column grouping, blank/zero differentiation, basic insertion and formatting are preserved.
+IMPORTANT LIMITATIONS: Column value mapping is provisional and needs validation with actual Power BI DataViewMatrix payload. AddColumn steps are recorded but NOT rendered. Formula parser supports only ROW('name') +/- ROW('name'), not percentages or duplicate names. Insertion is after a selected row; additional nesting and format menus are not implemented. Persistence needs host verification. Do not use for financial production.
 
-## Limitations
-- Not a compiled .pbiviz and not validated with your Power BI report.
-- The data mapping, nested custom insertion, repeated titles, ratio totals, and formatting persistence still require real Power BI integration testing.
-- Does not include Is Cost or Allow Expand flags.
+Install dependencies using npm install, then npm run build and npm run package on a machine with network and Power BI visuals tools. No .pbiviz is claimed.
