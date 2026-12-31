@@ -1,8 +1,6 @@
-# Advanced Financial Matrix 1.0.7 - reconstructed source preview
-This is a NEW source scaffold, not a compiled pbiviz and not a patch of v1.0.6. The earlier ZIP was not available in this environment.
+# Advanced Financial Matrix v1.0.8 integrated source
+Reconstructed complete source project combining field roles, matrix adapter, row expansion, insert-row editor, scroll layout and custom spacer distinction.
 
-Implemented: independent dimension/custom row types, explicit spacer rows, empty dimension title flattening, parent aggregation, compact expand toggles, scroll container with preserved scroll position, floating insertion editor, and basic formula evaluation.
+Build: npm install; npm run build; npm run package.
 
-IMPORTANT LIMITATIONS: Column value mapping is provisional and needs validation with actual Power BI DataViewMatrix payload. AddColumn steps are recorded but NOT rendered. Formula parser supports only ROW('name') +/- ROW('name'), not percentages or duplicate names. Insertion is after a selected row; additional nesting and format menus are not implemented. Persistence needs host verification. Do not use for financial production.
-
-Install dependencies using npm install, then npm run build and npm run package on a machine with network and Power BI visuals tools. No .pbiviz is claimed.
+Not validated in Power BI Desktop. Important limitations: column insertion records steps but does not render a computed column; measure mapping for Power BI subtotal nodes requires real payload validation; custom formula only supports ROW('name') addition/subtraction and is ambiguous for duplicate titles; parent percentages must use custom formulas; advanced format menus and Applied Steps editor not implemented. Do not use for production finance.

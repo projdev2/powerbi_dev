@@ -1,1 +1,1 @@
-{"compilerOptions":{"target":"ES2020","module":"commonjs","lib":["ES2020","DOM"],"strict":false,"esModuleInterop":true,"skipLibCheck":true},"include":["src/**/*.ts"]}
+{"compilerOptions":{"target":"ES2020","module":"commonjs","lib":["ES2020","DOM"],"strict":false,"skipLibCheck":true,"esModuleInterop":true},"include":["src/**/*.ts"]}
