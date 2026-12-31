@@ -1,20 +1,17 @@
-# Advanced Financial Matrix v1.0.1 (data mapping repair)
+# Advanced Financial Matrix v1.0.2 full source
 
-This release focuses on correcting the source matrix values and repeated measure columns shown in the user screenshot. The matrix mapper supports two common Power BI matrix shapes: measure leaves within the column hierarchy, and measures stored as multiple values per column group. It also respects `valueSourceIndex` when available.
+This is a complete replacement source project, not a patch.
 
-## Test requirements
-1. Compare each LE, VPE, VP, VPY, VPY% value with Power BI native Matrix at the same filters.
-2. Check multiple quarters, half-years, and multiple hierarchy levels.
-3. Check subtotals and row grand totals.
-4. Check duplicate account names under different parents.
-5. Check blank values and zero values separately.
-
-## Known limitations
-- The source code is not a finished or validated .pbiviz. Power BI Desktop validation is required.
-- The mapper uses a fallback heuristic for ambiguous matrix shapes; verify values before financial use.
-- Calculated rows/columns have intentionally been disabled until source values are verified.
-- The visual editor is basic, and multi-level header styling is not yet production-ready.
-- For repeated account names and totals, a future version must use full hierarchy identities rather than titles.
+## Changes from v1.0.1
+- Compact Design toggle replaces the three buttons in normal report view.
+- Expand/Collapse all controls appear only in design mode.
+- Suppresses unnamed empty leaves and empty generic subtotal placeholders.
+- Keeps named business totals such as TOTAL SALES.
+- Keeps row-title expand/collapse icons.
+- Includes row-style editor and basic matrix value mapping.
 
 ## Build
-`npm install && npx pbiviz package`
+Run `npm install` then `npx pbiviz package` in the project folder.
+
+## Limitations
+This is **not** a packaged .pbiviz. It is not tested with your Power BI data. Calculated rows/columns, Applied Steps and full Profitbase-like editing are not implemented. The matrix mapping remains a prototype and requires comparison against native Power BI Matrix, especially subtotals and multi-measure layouts. No Allow Expand or Is Cost flags are implemented.
